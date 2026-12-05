@@ -53,6 +53,61 @@ Serviço anti-evasão para restaurantes — detecta saídas sem pagamento em tem
 
 ---
 
+
+## 🤖 MEUAGENT / FRANCISCA — Agente de IA em produção no WhatsApp
+
+**Agente conversacional real · TTS neural · roteamento multi-provider com fallback**
+
+Assistente de voz e texto operando 24/7 no WhatsApp — não é demo, é o sistema que me atende:
+
+- **Roteamento LLM multi-provider** — cadeia de fallback automática entre providers (Anthropic/OpenAI/locais) com timeout adaptativo e failover medido em produção
+- **TTS neural PT-BR** — resposta por áudio com voz neural + texto, via Evolution API (sendMedia)
+- **Anti-loop por design** — deduplicação de mensagens self-chat via ledger de IDs enviados
+- **Self-healing** — watchdog monitora latência de provider e alerta antes da degradação virar falha
+- **Diagnóstico em produção** — rastrei causa raiz de respostas degradadas (timeout de provider vs. modelo 3B de fallback) via métricas do banco, não achismo
+
+**Stack:** Node.js · Python · Docker · SQLite ledger · Evolution API · Whisper/TTS neural
+
+---
+
+## 🔀 OMNIRoute — Gateway LLM multi-provider
+
+**491 modelos catalogados · 9+ providers · fallback automático medido**
+
+Gateway de roteamento entre providers de LLM com:
+
+- Health-check e circuit breaker por provider
+- Rotação de credenciais lida do vault a cada chamada
+- Métricas de latência/falha por modelo — base real para tiering cognitivo do Orchestrator
+
+---
+
+## 🏗️ Produtos SaaS em produção — um engenheiro, várias frentes
+
+| Produto | Domínio | Stack | Estado |
+|---|---|---|---|
+| **Speedsand** | E-commerce | Next.js · checkout Pix · páginas de status de pedido | 🟢 [speedsand.com.br](https://speedsand.com.br) no ar |
+| **POS de Balcão** | Restaurantes (ponto de venda) | TypeScript · Node · React | Em operação |
+| **KDS** | Kitchen Display System | TypeScript · Node · React · tempo real | Em operação |
+| **ContaCerta AI** | Contabilidade inteligente | Python · FastAPI · TypeScript | Em operação |
+| **MeuPack** | SaaS de gestão | Full-stack · multi-tenant | Em produção |
+| **CyberGuardian** | Scanner de segurança | Python · dashboard · CI próprio | Em produção |
+
+---
+
+## ⚖️ O que isso significa na prática — comparação honesta
+
+| | Dev sênior tradicional | Eu + sistema de orquestração |
+|---|---|---|
+| **Frentes simultâneas** | 1–2 projetos | 7+ sistemas em produção mantidos por 1 pessoa |
+| **Execução** | Sequencial, limitada a horas | DAG waves — subagentes em paralelo, delegação tipada |
+| **Cobertura de stack** | Especializa em 1–2 | Backend + frontend + IA + visão + DevOps + dados |
+| **Qualidade** | Depende de energia do dia | 1.115 testes, coverage gates, ledger auditável — o sistema não cansa |
+| **Custo de entrega** | Salário de equipe | Fração — tiering cognitivo usa modelo econômico primeiro |
+| **Observabilidade** | Ferramenta terceira | Construída por mim: Prometheus + 21 dashboards + replay |
+
+> O ponto não é "IA substitui dev" — é que **um engenheiro que constrói seu próprio sistema de orquestração opera com a capacidade de uma squad**. Eu continuo responsável por cada decisão arquitetural; o sistema multiplica a execução.
+
 ## Competências técnicas
 
 | Área | Stack |
