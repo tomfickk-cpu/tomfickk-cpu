@@ -108,6 +108,22 @@ Gateway de roteamento entre providers de LLM com:
 
 > O ponto não é "IA substitui dev" — é que **um engenheiro que constrói seu próprio sistema de orquestração opera com a capacidade de uma squad**. Eu continuo responsável por cada decisão arquitetural; o sistema multiplica a execução.
 
+
+## 📐 Complexidade dos projetos vs. portfólio típico de dev sênior
+
+| Classe de engenharia | O que aparece em portfólios comuns | O que eu construí (em produção) |
+|---|---|---|
+| **Sistemas distribuídos** | Tutorial de microserviços, docker-compose de exemplo | Orchestrator: DAG waves, fila durável com leases/idempotência, ledger append-only com replay, 916 agentes registrados |
+| **IA aplicada** | Chatbot com 1 chamada de API de LLM | MeuAgent: roteamento multi-provider com fallback medido, TTS neural, anti-loop, self-healing em produção 24/7 |
+| **Infra de IA** | (raro) | OmniRoute: gateway próprio — 491 modelos, circuit breaker, tiering cognitivo por custo/qualidade |
+| **Visão computacional** | Demo de OpenCV em vídeo local | Gerente Guardião: ReID multi-câmera sem facial (LGPD by design), ONNX, fail-closed com POS real |
+| **Produto que cobra dinheiro** | Landing page estática | Speedsand no ar com checkout Pix real + POS + KDS + ContaCerta — sistemas que processam operação de verdade |
+| **Testes e evidência** | "coverage: alguns testes" | 1.115 testes no Orchestrator, coverage gate, CI que exige efeito observável (não só exit 0) |
+| **Observabilidade** | Print de dashboard de terceiros | Prometheus + 21 dashboards Grafana + replay completo de runs — construídos por mim |
+| **Compliance** | Mencionado no currículo | LGPD/eMAG implementados como requisito arquitetural, não como promessa |
+
+**Resumo para quem avalia:** a diferença não é só quantidade — é *classe de problema*. A maioria dos portfólios mostra CRUDs e clones. Este perfil mostra sistemas distribuídos, agentes de IA em produção, visão computacional e produtos que faturam — todos auditáveis no código e nas métricas publicadas nos repositórios.
+
 ## Competências técnicas
 
 | Área | Stack |
