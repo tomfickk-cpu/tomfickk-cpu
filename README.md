@@ -124,6 +124,24 @@ Gateway de roteamento entre providers de LLM com:
 
 **Resumo para quem avalia:** a diferença não é só quantidade — é *classe de problema*. A maioria dos portfólios mostra CRUDs e clones. Este perfil mostra sistemas distribuídos, agentes de IA em produção, visão computacional e produtos que faturam — todos auditáveis no código e nas métricas publicadas nos repositórios.
 
+
+## 📊 Em números — este perfil vs. perfil típico de dev sênior no GitHub
+
+| Métrica | Perfil sênior típico no GitHub | Este perfil |
+|---|---|---|
+| Sistemas distribuídos próprios publicados | 0–1 (geralmente fork ou demo) | **2** (Orchestrator + OmniRoute gateway) |
+| Agentes de IA em produção 24/7 | 0 | **1** (MeuAgent/Francisca — WhatsApp + TTS + fallback medido) |
+| Produtos SaaS cobrando cliente real | 0–1 | **6** (Speedsand, POS, KDS, ContaCerta, MeuPack, CyberGuardian) |
+| Testes automatizados no projeto flagship | ~10–100 | **1.115** no Orchestrator + coverage gate |
+| Agentes/skills no catálogo de orquestração | n/a | **916** registrados e roteados por intenção |
+| Dashboards de observabilidade próprios | 0 (usa Datadog/Grafana Cloud pronto) | **21** Grafana + Prometheus self-hosted |
+| Visão computacional em operação real | raro | ReID multi-câmera LGPD-friendly em restaurante |
+| Execução paralela auditável | CI de terceiros | DAG waves + ledger append-only com replay de cada run |
+| Compliance implementada (não citada) | checkbox | LGPD + eMAG como requisito arquitetural |
+| Métricas publicadas com fonte | claims no README | Ledger/banco — números verificáveis, não estimativa |
+
+> **Leitura honesta:** não é "dev vs. dev" — é dev vs. dev-que-construiu-sua-própria-plataforma-de-engenharia. As métricas acima estão nos repositórios e nos dashboards; convido qualquer avaliador a pedir o replay de uma run.
+
 ## Competências técnicas
 
 | Área | Stack |
