@@ -76,7 +76,7 @@ O cliente entra, escolhe o plano e compra sozinho — sem vendas manual:
 | 🎁 **DEMO** | Grátis | ~0,5% — 5 agents | Teste a instalação, setup guiado |
 | **ESSENTIAL** | R$17/mês | ~5% — 46 agents | Todas as plataformas (OpenCode, Cursor, VS Code, Windsurf) |
 | **PRO** | R$67/mês | 50% — 458 agents nível STANDARD | Web/mobile/backend — sem Orchestrator |
-| 🃏 **INTERPRISE** | ~~R$247~~ **R$147/mês** (40% OFF) | 100% — 984 agents + Orchestrator | Delegação automática, IA/ML, Cloud, IoT, suporte VIP |
+| 🃏 **INTERPRISE** | ~~R$247~~ **R$147/mês** (40% OFF) | 100% — 928 agents + Orchestrator | Delegação automática, IA/ML, Cloud, IoT, suporte VIP |
 | ♾️ **INTERPRISE VITALÍCIO** | **R$3.500 único** | 100% — idêntico ao Interprise | Paga uma vez só: atualizações e suporte VIP **para sempre**, licença transferível |
 
 ![Checkout MeuPack — assinatura e pagamento único via Mercado Pago](projetos/meupack/assets/checkout.png)
