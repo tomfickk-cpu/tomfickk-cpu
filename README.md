@@ -125,6 +125,58 @@ Gateway de roteamento entre providers de LLM com:
 
 ---
 
+## 🧾 CONTACERTA — contabilidade inteligente por IA
+
+**O assistente fiscal-contábil que executa sozinho — com base legal citada em cada ação**
+
+![ContaCerta](projetos/contacerta/assets/hero.png)
+
+- **PGDAS-D, DEFIS, NF-e automática e SPED** — a IA executa tarefas que levariam 40+ horas/mês, em segundos
+- **Cross-check fiscal diário** — cruza PDV × NF-e × EFD × PGDAS-D × eSocial e encontra divergências antes do fisco
+- **Simulação tributária** — compara MEI vs Simples vs Presumido vs Real com carga efetiva real
+- **Anti-alucinação** — RAG em fontes legais verificadas; se não tem certeza, diz "consulte seu contador"
+- **LGPD total** — AES-256, 2FA + biometria, ROPA documentado, DPO designado
+
+![ContaCerta — resumo de impacto](projetos/contacerta/assets/resumo.png)
+
+**Resultado:** 40+ horas economizadas/mês · 15+ obrigações monitoradas · R$ 0 em multas por esquecimento
+
+---
+
+## 🏢 NEOERP LUX — ERP completo on-premise
+
+**Seus dados ficam na sua máquina — sem mensalidade de nuvem**
+
+![NeoERP Lux](projetos/neoerp/assets/hero.png)
+
+- **Dashboard em tempo real** — vendas do dia, faturamento, produtos parados, alertas
+- **PDV** — ponto de venda com Pix, cartão e dinheiro; venda finalizada em segundos
+- **Estoque com alerta de mínimo** — avisa antes de faltar produto
+- **NF-e, financeiro, compras, clientes, relatórios** (exporta CSV/PDF) — a operação inteira num painel
+- **Insights com IA local** — LLM on-premise, zero dado saindo da empresa
+
+![NeoERP — dashboard real](projetos/neoerp/assets/dashboard.png)
+
+![NeoERP — PDV](projetos/neoerp/assets/pdv.png)
+
+---
+
+## 🍽️ KDS RESTAURANTE — do pedido ao prato, em tempo real
+
+**Kitchen Display System + PDV + gestão de mesas + pagamentos — software registrado no INPI**
+
+![KDS Restaurante](projetos/kds/assets/hero.png)
+
+- **Display de cozinha em tempo real** — pedidos por tempo, prioridade e estação; atraso pisca em vermelho
+- **Tempo real de verdade** — pedido fechado no caixa aparece na cozinha instantaneamente (WebSocket)
+- **Pix nativo** — integração direta, sem intermediários
+- **Funciona offline** — tablet na cozinha, PC no caixa, celular do gestor, tudo sincronizado
+- **Registro INPI** — software protegido
+
+![KDS — display de cozinha](projetos/kds/assets/display.png)
+
+---
+
 ## 🏗️ Produtos SaaS em produção — um engenheiro, várias frentes
 
 | Produto | Domínio | Stack | Estado |
