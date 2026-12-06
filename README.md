@@ -13,7 +13,7 @@ Trabalho diariamente com o que o mercado chama de *AI-native development*: **con
 
 ## 🧠 [ORCHESTRATOR](https://github.com/tomfickk-cpu/orchestrator)
 
-**928 agentes de IA · 1.332 testes · 92,8% de cobertura · v4.67.0**
+**928 agentes de IA · 1.349 testes · 92,8% de cobertura · v4.67.0**
 
 ![Orchestrator](projetos/orchestrator/assets/cover.png)
 
@@ -40,7 +40,7 @@ Plataforma de orquestração neural multiagente em produção:
 
 ## 📦 MEUPACK — o Orchestrator como produto SaaS
 
-**928 agentes especializados · instalação 1-clique · 97,3% de economia em créditos de IA**
+**928 agentes especializados · instalação 1-clique · 67x de economia medida em produção**
 
 ![MeuPack](projetos/meupack/assets/cover.png)
 
@@ -213,7 +213,7 @@ Gateway de roteamento entre providers de LLM com:
 | **Frentes simultâneas** | 1–2 projetos | 7+ sistemas em produção mantidos por 1 pessoa |
 | **Execução** | Sequencial, limitada a horas | DAG waves — subagentes em paralelo, delegação tipada |
 | **Cobertura de stack** | Especializa em 1–2 | Backend + frontend + IA + visão + DevOps + dados |
-| **Qualidade** | Depende de energia do dia | 1.332 testes, coverage gates, ledger auditável — o sistema não cansa |
+| **Qualidade** | Depende de energia do dia | 1.349 testes, coverage gates, ledger auditável — o sistema não cansa |
 | **Custo de entrega** | Salário de equipe | Fração — tiering cognitivo usa modelo econômico primeiro |
 | **Observabilidade** | Ferramenta terceira | Construída por mim: Prometheus + 21 dashboards + replay |
 
@@ -229,7 +229,7 @@ Gateway de roteamento entre providers de LLM com:
 | **Infra de IA** | (raro) | OmniRoute: gateway próprio — 491 modelos, circuit breaker, tiering cognitivo por custo/qualidade |
 | **Visão computacional** | Demo de OpenCV em vídeo local | Gerente Guardião: ReID multi-câmera sem facial (LGPD by design), ONNX, fail-closed com POS real |
 | **Produto que cobra dinheiro** | Landing page estática | Speedsand no ar com checkout Pix real + POS + KDS + ContaCerta — sistemas que processam operação de verdade |
-| **Testes e evidência** | "coverage: alguns testes" | 1.332 testes no Orchestrator, coverage gate, CI que exige efeito observável (não só exit 0) |
+| **Testes e evidência** | "coverage: alguns testes" | 1.349 testes no Orchestrator, coverage gate, CI que exige efeito observável (não só exit 0) |
 | **Observabilidade** | Print de dashboard de terceiros | Prometheus + 21 dashboards Grafana + replay completo de runs — construídos por mim |
 | **Compliance** | Mencionado no currículo | LGPD/eMAG implementados como requisito arquitetural, não como promessa |
 
@@ -243,7 +243,7 @@ Gateway de roteamento entre providers de LLM com:
 | Sistemas distribuídos próprios publicados | 0–1 (geralmente fork ou demo) | **2** (Orchestrator + OmniRoute gateway) |
 | Agentes de IA em produção 24/7 | 0 | **1** (MeuAgent/Francisca — WhatsApp + TTS + fallback medido) |
 | Produtos SaaS cobrando cliente real | 0–1 | **6** (Speedsand, POS, KDS, ContaCerta, MeuPack, CyberGuardian) |
-| Testes automatizados no projeto flagship | ~10–100 | **1.332** no Orchestrator + coverage gate |
+| Testes automatizados no projeto flagship | ~10–100 | **1.349** no Orchestrator + coverage gate |
 | Agentes/skills no catálogo de orquestração | n/a | **928** registrados e roteados por intenção |
 | Dashboards de observabilidade próprios | 0 (usa Datadog/Grafana Cloud pronto) | **21** Grafana + Prometheus self-hosted |
 | Visão computacional em operação real | raro | ReID multi-câmera LGPD-friendly em restaurante |
