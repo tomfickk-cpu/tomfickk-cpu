@@ -38,6 +38,29 @@ Plataforma de orquestração neural multiagente em produção:
 
 ---
 
+## 📦 MEUPACK — o Orchestrator como produto SaaS
+
+**983 agentes especializados · instalação 1-clique · 97,3% de economia em créditos de IA**
+
+![MeuPack](projetos/meupack/assets/cover.png)
+
+O Orchestrator entregue como produto — não só engenharia, mas distribuição real:
+
+- **Catálogo unificado** — dev · cloud · IA · segurança · automação, roteado por PolicyEngine com confiança explícita
+- **25 profissões executadas** — engenharia, jurídico, saúde, hotelaria e mais, via DAG em waves
+- **Fila durável SQLite** — leases, retry, idempotência, resume após crash; ledger append-only com replay
+- **PlayMode anti-alucinação** — explora a codebase real antes de gerar código
+- **Licenças HMAC-SHA256** + webhook de pagamento validado — distribuição comercial pronta
+- **Motor compilado em Nuitka** — Windows, Linux e macOS
+
+**O motor rodando de verdade** — health check, roteamento de checkout Pix, fila durável e extrato de custo:
+
+![Demo do motor MeuPack no terminal](projetos/meupack/assets/demo-terminal.gif)
+
+🌐 **[meupack.dev](https://meupack.dev)** · cartão de visita: [meupack.dev/cartao.html](https://meupack.dev/cartao.html)
+
+---
+
 ## 🛡️ GERENTE GUARDIÃO
 
 **Visão computacional real · 41 testes · 19 checks E2E · separação ReID medida**
