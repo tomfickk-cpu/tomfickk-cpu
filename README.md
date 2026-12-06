@@ -64,12 +64,22 @@ O Orchestrator entregue como produto — não só engenharia, mas distribuição
 O cliente entra, escolhe o plano e compra sozinho — sem vendas manual:
 
 - **Checkout integrado Mercado Pago** — assinatura mensal com cancelamento quando quiser, ou pagamento único (30 dias)
-- **INTERPRISE R$147/mês** — 928 agents + Orchestrator completo · **ESSENTIAL R$17/mês** — 46 agents essenciais
 - **Licença nova a cada cobrança** — chave HMAC entregue por e-mail automaticamente após aprovação do webhook
-- **Licença vitalícia** — opção sem mensalidade, transferível
 - **Webhooks validados** — entrega fail-closed: só libera licença com pagamento confirmado
 
-![Checkout MeuPack — planos INTERPRISE e ESSENTIAL](projetos/meupack/assets/checkout.png)
+#### Planos — iguais ao site
+
+![Planos MeuPack — DEMO, ESSENTIAL, PRO, INTERPRISE e VITALÍCIO](projetos/meupack/assets/planos.png)
+
+| Plano | Preço | Capacidade | Destaque |
+|---|---|---|---|
+| 🎁 **DEMO** | Grátis | ~0,5% — 5 agents | Teste a instalação, setup guiado |
+| **ESSENTIAL** | R$17/mês | ~5% — 46 agents | Todas as plataformas (OpenCode, Cursor, VS Code, Windsurf) |
+| **PRO** | R$67/mês | 50% — 458 agents nível STANDARD | Web/mobile/backend — sem Orchestrator |
+| 🃏 **INTERPRISE** | ~~R$247~~ **R$147/mês** (40% OFF) | 100% — 984 agents + Orchestrator | Delegação automática, IA/ML, Cloud, IoT, suporte VIP |
+| ♾️ **INTERPRISE VITALÍCIO** | **R$3.500 único** | 100% — idêntico ao Interprise | Paga uma vez só: atualizações e suporte VIP **para sempre**, licença transferível |
+
+![Checkout MeuPack — assinatura e pagamento único via Mercado Pago](projetos/meupack/assets/checkout.png)
 
 🌐 **[meupack.dev](https://meupack.dev)** · cartão de visita: [meupack.dev/cartao.html](https://meupack.dev/cartao.html) · assinar: [meupack.dev/assinar.html](https://meupack.dev/assinar.html)
 
