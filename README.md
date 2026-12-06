@@ -253,6 +253,17 @@ Gateway de roteamento entre providers de LLM com:
 
 > **Leitura honesta:** não é "dev vs. dev" — é dev vs. dev-que-construiu-sua-própria-plataforma-de-engenharia. As métricas acima estão nos repositórios e nos dashboards; convido qualquer avaliador a pedir o replay de uma run.
 
+## 🌍 Contribuições open source
+
+Uso diariamente a infra que a comunidade mantém — então contribuo de volta com fixes encontrados em produção real:
+
+| Projeto | Contribuição | Status |
+|---|---|---|
+| [evolution-api](https://github.com/evolution-foundation/evolution-api) (WhatsApp API) | [PR #2822](https://github.com/evolution-foundation/evolution-api/pull/2822) — fix: `findMessages` ignorava o filtro `fromMe=false` em dois code paths (count + result) | ✅ Aprovada — aguardando merge |
+| [typescript-sdk](https://github.com/modelcontextprotocol/typescript-sdk) (MCP oficial) | [PR #3277](https://github.com/modelcontextprotocol/typescript-sdk/pull/3277) — docs: troubleshooting do `inputSchema` gerado vazio quando o schema vem na forma errada | ✅ Aguardando review |
+
+> Ambos os achados vieram de bugs que bateram em **produção minha** — o MeuAgent roda sobre Evolution API e o Orchestrator fala MCP. Quando o problema é da dependência, eu subo o fix pra todo mundo.
+
 ## Competências técnicas
 
 | Área | Stack |
