@@ -40,7 +40,7 @@ Plataforma de orquestração neural multiagente em produção:
 
 ## 📦 MEUPACK — o Orchestrator como produto SaaS
 
-**983 agentes especializados · instalação 1-clique · 97,3% de economia em créditos de IA**
+**984 agentes especializados · instalação 1-clique · 97,3% de economia em créditos de IA**
 
 ![MeuPack](projetos/meupack/assets/cover.png)
 
@@ -64,7 +64,7 @@ O Orchestrator entregue como produto — não só engenharia, mas distribuição
 O cliente entra, escolhe o plano e compra sozinho — sem vendas manual:
 
 - **Checkout integrado Mercado Pago** — assinatura mensal com cancelamento quando quiser, ou pagamento único (30 dias)
-- **INTERPRISE R$147/mês** — 974 agents + Orchestrator completo · **ESSENTIAL R$17/mês** — 46 agents essenciais
+- **INTERPRISE R$147/mês** — 984 agents + Orchestrator completo · **ESSENTIAL R$17/mês** — 46 agents essenciais
 - **Licença nova a cada cobrança** — chave HMAC entregue por e-mail automaticamente após aprovação do webhook
 - **Licença vitalícia** — opção sem mensalidade, transferível
 - **Webhooks validados** — entrega fail-closed: só libera licença com pagamento confirmado
