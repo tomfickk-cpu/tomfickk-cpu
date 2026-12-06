@@ -57,7 +57,19 @@ O Orchestrator entregue como produto — não só engenharia, mas distribuição
 
 ![Demo do motor MeuPack no terminal](projetos/meupack/assets/demo-terminal.gif)
 
-🌐 **[meupack.dev](https://meupack.dev)** · cartão de visita: [meupack.dev/cartao.html](https://meupack.dev/cartao.html)
+### Sistema de distribuição self-service
+
+O cliente entra, escolhe o plano e compra sozinho — sem vendas manual:
+
+- **Checkout integrado Mercado Pago** — assinatura mensal com cancelamento quando quiser, ou pagamento único (30 dias)
+- **INTERPRISE R$147/mês** — 974 agents + Orchestrator completo · **ESSENTIAL R$17/mês** — 46 agents essenciais
+- **Licença nova a cada cobrança** — chave HMAC entregue por e-mail automaticamente após aprovação do webhook
+- **Licença vitalícia** — opção sem mensalidade, transferível
+- **Webhooks validados** — entrega fail-closed: só libera licença com pagamento confirmado
+
+![Checkout MeuPack — planos INTERPRISE e ESSENTIAL](projetos/meupack/assets/checkout.png)
+
+🌐 **[meupack.dev](https://meupack.dev)** · cartão de visita: [meupack.dev/cartao.html](https://meupack.dev/cartao.html) · assinar: [meupack.dev/assinar.html](https://meupack.dev/assinar.html)
 
 ---
 
