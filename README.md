@@ -141,6 +141,8 @@ Gateway de roteamento entre providers de LLM com:
 
 **Resultado:** 40+ horas economizadas/mês · 15+ obrigações monitoradas · R$ 0 em multas por esquecimento
 
+![ContaCerta — tour pela plataforma](projetos/contacerta/assets/demo-contacerta.gif)
+
 ---
 
 ## 🏢 NEOERP LUX — ERP completo on-premise
@@ -159,6 +161,8 @@ Gateway de roteamento entre providers de LLM com:
 
 ![NeoERP — PDV](projetos/neoerp/assets/pdv.png)
 
+![NeoERP — navegação real pelo sistema](projetos/neoerp/assets/demo-neoerp.gif)
+
 ---
 
 ## 🍽️ KDS RESTAURANTE — do pedido ao prato, em tempo real
@@ -174,6 +178,8 @@ Gateway de roteamento entre providers de LLM com:
 - **Registro INPI** — software protegido
 
 ![KDS — display de cozinha](projetos/kds/assets/display.png)
+
+![KDS — o software rodando de verdade](projetos/kds/assets/demo-kds.gif)
 
 ---
 
