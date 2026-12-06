@@ -44,6 +44,8 @@ Plataforma de orquestração neural multiagente em produção:
 
 ![MeuPack](projetos/meupack/assets/cover.png)
 
+![MeuPack — Visão de Águia, meupack.dev](projetos/meupack/assets/visao-de-aguia.png)
+
 O Orchestrator entregue como produto — não só engenharia, mas distribuição real:
 
 - **Catálogo unificado** — dev · cloud · IA · segurança · automação, roteado por PolicyEngine com confiança explícita
