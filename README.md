@@ -133,7 +133,7 @@ Gateway de roteamento entre providers de LLM com:
 | **POS de Balcão** | Restaurantes (ponto de venda) | TypeScript · Node · React | Em operação |
 | **KDS** | Kitchen Display System | TypeScript · Node · React · tempo real | Em operação |
 | **ContaCerta AI** | Contabilidade inteligente | Python · FastAPI · TypeScript | Em operação |
-| **MeuPack** | SaaS de gestão | Full-stack · multi-tenant | Em produção |
+| **MeuPack** | Orquestrador multiagente SaaS | Orchestrator · 984 agents · fila durável · licenças HMAC | 🟢 [meupack.dev](https://meupack.dev) no ar |
 | **CyberGuardian** | Scanner de segurança | Python · dashboard · CI próprio | Em produção |
 
 ---
