@@ -17,6 +17,10 @@ Trabalho diariamente com o que o mercado chama de *AI-native development*: **con
 
 ![Orchestrator](projetos/orchestrator/assets/cover.png)
 
+**O motor rodando de verdade** — health check, roteamento de checkout Pix, fila durável e ledger de custo:
+
+![Demo do Orchestrator no terminal](projetos/orchestrator/assets/demo-terminal.gif)
+
 Plataforma de orquestração neural multiagente em produção:
 
 - **Roteamento por intenção** com confiança explícita e fallback 3+1 camadas
@@ -29,6 +33,8 @@ Plataforma de orquestração neural multiagente em produção:
 - **Compliance nativa** — LGPD, eMAG e verticais brasileiras (Pix/BACEN, licitações)
 
 📊 **Métricas de produção:** 157 runs no ledger · 90,4% de sucesso · roteamento < 1s · 69 releases versionadas
+
+🌐 **Vitrine comercial:** [meupack.dev](https://meupack.dev) — o Orchestrator empacotado como produto
 
 ---
 
