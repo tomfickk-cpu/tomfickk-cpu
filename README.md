@@ -207,7 +207,7 @@ que conecta clientes aos sistemas acima.
 
 ![Aladim Soluções — navegação completa do site](projetos/aladim/assets/demo-aladim.gif)
 
-![video](projetos/aladim/assets/demo-aladim.mp4)
+https://github.com/user-attachments/assets/2038884b-e31b-466a-a632-6f3c7cc0214f
 
 ---
 
