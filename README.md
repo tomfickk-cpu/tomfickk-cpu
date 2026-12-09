@@ -207,6 +207,8 @@ que conecta clientes aos sistemas acima.
 
 ![Aladim Soluções — navegação completa do site](projetos/aladim/assets/demo-aladim.gif)
 
+![video](projetos/aladim/assets/demo-aladim.mp4)
+
 ---
 
 ## 🏗️ Produtos SaaS em produção — um engenheiro, várias frentes
