@@ -201,6 +201,12 @@ que conecta clientes aos sistemas acima.
 
 🌐 **[aladim-solucoes.vercel.app](https://aladim-solucoes.vercel.app)** — HTML/CSS/JS vanilla, zero framework, Lighthouse-friendly
 
+![Aladim Soluções — hero](projetos/aladim/assets/hero.png)
+
+![Aladim Soluções — casos reais embutidos](projetos/aladim/assets/cases.png)
+
+![Aladim Soluções — navegação completa do site](projetos/aladim/assets/demo-aladim.gif)
+
 ---
 
 ## 🏗️ Produtos SaaS em produção — um engenheiro, várias frentes
