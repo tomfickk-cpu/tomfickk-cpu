@@ -13,7 +13,7 @@ Trabalho diariamente com o que o mercado chama de *AI-native development*: **con
 
 ## 🧠 [ORCHESTRATOR](https://github.com/tomfickk-cpu/orchestrator)
 
-**928 agentes de IA · 1.349 testes · 92,8% de cobertura · v4.67.0**
+**966 agentes de IA · 1.367 testes · 90,6% de cobertura · v4.70.0**
 
 ![Orchestrator](projetos/orchestrator/assets/cover.png)
 
@@ -32,7 +32,7 @@ Plataforma de orquestração neural multiagente em produção:
 - **Observabilidade** — Prometheus + 21 dashboards Grafana
 - **Compliance nativa** — LGPD, eMAG e verticais brasileiras (Pix/BACEN, licitações)
 
-📊 **Métricas de produção:** 157 runs no ledger · 90,4% de sucesso · roteamento < 1s · 69 releases versionadas
+📊 **Métricas de produção:** 157 runs no ledger · 90,4% de sucesso · roteamento < 1s · 70 releases versionadas
 
 🌐 **Vitrine comercial:** [meupack.dev](https://meupack.dev) — o Orchestrator empacotado como produto
 
@@ -40,7 +40,7 @@ Plataforma de orquestração neural multiagente em produção:
 
 ## 📦 MEUPACK — o Orchestrator como produto SaaS
 
-**928 agentes especializados · instalação 1-clique · 67x de economia medida em produção**
+**966 agentes especializados · instalação 1-clique · 67x de economia medida em produção**
 
 ![MeuPack](projetos/meupack/assets/cover.png)
 
@@ -76,7 +76,7 @@ O cliente entra, escolhe o plano e compra sozinho — sem vendas manual:
 | 🎁 **DEMO** | Grátis | ~0,5% — 5 agents | Teste a instalação, setup guiado |
 | **ESSENTIAL** | R$17/mês | ~5% — 46 agents | Todas as plataformas (OpenCode, Cursor, VS Code, Windsurf) |
 | **PRO** | R$67/mês | 50% — 458 agents nível STANDARD | Web/mobile/backend — sem Orchestrator |
-| 🃏 **INTERPRISE** | ~~R$247~~ **R$147/mês** (40% OFF) | 100% — 928 agents + Orchestrator | Delegação automática, IA/ML, Cloud, IoT, suporte VIP |
+| 🃏 **INTERPRISE** | ~~R$247~~ **R$147/mês** (40% OFF) | 100% — 966 agents + Orchestrator | Delegação automática, IA/ML, Cloud, IoT, suporte VIP |
 | ♾️ **INTERPRISE VITALÍCIO** | **R$3.500 único** | 100% — idêntico ao Interprise | Paga uma vez só: atualizações e suporte VIP **para sempre**, licença transferível |
 
 ![Checkout MeuPack — assinatura e pagamento único via Mercado Pago](projetos/meupack/assets/checkout.png)
@@ -201,7 +201,7 @@ Gateway de roteamento entre providers de LLM com:
 | **POS de Balcão** | Restaurantes (ponto de venda) | TypeScript · Node · React | Em operação |
 | **KDS** | Kitchen Display System | TypeScript · Node · React · tempo real | Em operação |
 | **ContaCerta AI** | Contabilidade inteligente | Python · FastAPI · TypeScript | Em operação |
-| **MeuPack** | Orquestrador multiagente SaaS | Orchestrator · 928 agents · fila durável · licenças HMAC | 🟢 [meupack.dev](https://meupack.dev) no ar |
+| **MeuPack** | Orquestrador multiagente SaaS | Orchestrator · 966 agents · fila durável · licenças HMAC | 🟢 [meupack.dev](https://meupack.dev) no ar |
 | **CyberGuardian** | Scanner de segurança | Python · dashboard · CI próprio | Em produção |
 
 ---
@@ -213,7 +213,7 @@ Gateway de roteamento entre providers de LLM com:
 | **Frentes simultâneas** | 1–2 projetos | 7+ sistemas em produção mantidos por 1 pessoa |
 | **Execução** | Sequencial, limitada a horas | DAG waves — subagentes em paralelo, delegação tipada |
 | **Cobertura de stack** | Especializa em 1–2 | Backend + frontend + IA + visão + DevOps + dados |
-| **Qualidade** | Depende de energia do dia | 1.349 testes, coverage gates, ledger auditável — o sistema não cansa |
+| **Qualidade** | Depende de energia do dia | 1.367 testes, coverage gates, ledger auditável — o sistema não cansa |
 | **Custo de entrega** | Salário de equipe | Fração — tiering cognitivo usa modelo econômico primeiro |
 | **Observabilidade** | Ferramenta terceira | Construída por mim: Prometheus + 21 dashboards + replay |
 
@@ -224,12 +224,12 @@ Gateway de roteamento entre providers de LLM com:
 
 | Classe de engenharia | O que aparece em portfólios comuns | O que eu construí (em produção) |
 |---|---|---|
-| **Sistemas distribuídos** | Tutorial de microserviços, docker-compose de exemplo | Orchestrator: DAG waves, fila durável com leases/idempotência, ledger append-only com replay, 928 agentes registrados |
+| **Sistemas distribuídos** | Tutorial de microserviços, docker-compose de exemplo | Orchestrator: DAG waves, fila durável com leases/idempotência, ledger append-only com replay, 966 agentes registrados |
 | **IA aplicada** | Chatbot com 1 chamada de API de LLM | MeuAgent: roteamento multi-provider com fallback medido, TTS neural, anti-loop, self-healing em produção 24/7 |
 | **Infra de IA** | (raro) | OmniRoute: gateway próprio — 491 modelos, circuit breaker, tiering cognitivo por custo/qualidade |
 | **Visão computacional** | Demo de OpenCV em vídeo local | Gerente Guardião: ReID multi-câmera sem facial (LGPD by design), ONNX, fail-closed com POS real |
 | **Produto que cobra dinheiro** | Landing page estática | Speedsand no ar com checkout Pix real + POS + KDS + ContaCerta — sistemas que processam operação de verdade |
-| **Testes e evidência** | "coverage: alguns testes" | 1.349 testes no Orchestrator, coverage gate, CI que exige efeito observável (não só exit 0) |
+| **Testes e evidência** | "coverage: alguns testes" | 1.367 testes no Orchestrator, coverage gate, CI que exige efeito observável (não só exit 0) |
 | **Observabilidade** | Print de dashboard de terceiros | Prometheus + 21 dashboards Grafana + replay completo de runs — construídos por mim |
 | **Compliance** | Mencionado no currículo | LGPD/eMAG implementados como requisito arquitetural, não como promessa |
 
@@ -243,8 +243,8 @@ Gateway de roteamento entre providers de LLM com:
 | Sistemas distribuídos próprios publicados | 0–1 (geralmente fork ou demo) | **2** (Orchestrator + OmniRoute gateway) |
 | Agentes de IA em produção 24/7 | 0 | **1** (MeuAgent/Francisca — WhatsApp + TTS + fallback medido) |
 | Produtos SaaS cobrando cliente real | 0–1 | **6** (Speedsand, POS, KDS, ContaCerta, MeuPack, CyberGuardian) |
-| Testes automatizados no projeto flagship | ~10–100 | **1.349** no Orchestrator + coverage gate |
-| Agentes/skills no catálogo de orquestração | n/a | **928** registrados e roteados por intenção |
+| Testes automatizados no projeto flagship | ~10–100 | **1.367** no Orchestrator + coverage gate |
+| Agentes/skills no catálogo de orquestração | n/a | **966** registrados e roteados por intenção |
 | Dashboards de observabilidade próprios | 0 (usa Datadog/Grafana Cloud pronto) | **21** Grafana + Prometheus self-hosted |
 | Visão computacional em operação real | raro | ReID multi-câmera LGPD-friendly em restaurante |
 | Execução paralela auditável | CI de terceiros | DAG waves + ledger append-only com replay de cada run |
