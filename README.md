@@ -193,6 +193,16 @@ Gateway de roteamento entre providers de LLM com:
 
 ---
 
+## 🪔 [ALADIM SOLUÇÕES](https://github.com/tomfickk-cpu/aladim-solucoes) — site institucional da operação
+
+Lâmpada mágica em software: landing completa com SEO técnico, casos reais dos produtos
+(Orchestrator, ContaCerta, NeoERP, KDS) e CTA direto pro WhatsApp — a vitrine comercial
+que conecta clientes aos sistemas acima.
+
+🌐 **[aladim-solucoes.vercel.app](https://aladim-solucoes.vercel.app)** — HTML/CSS/JS vanilla, zero framework, Lighthouse-friendly
+
+---
+
 ## 🏗️ Produtos SaaS em produção — um engenheiro, várias frentes
 
 | Produto | Domínio | Stack | Estado |
@@ -202,6 +212,7 @@ Gateway de roteamento entre providers de LLM com:
 | **KDS** | Kitchen Display System | TypeScript · Node · React · tempo real | Em operação |
 | **ContaCerta AI** | Contabilidade inteligente | Python · FastAPI · TypeScript | Em operação |
 | **MeuPack** | Orquestrador multiagente SaaS | Orchestrator · 966 agents · fila durável · licenças HMAC | 🟢 [meupack.dev](https://meupack.dev) no ar |
+| **Aladim Soluções** | Site institucional | HTML/CSS/JS vanilla · SEO · casos reais · CTA WhatsApp | 🟢 [aladim-solucoes.vercel.app](https://aladim-solucoes.vercel.app) no ar |
 | **CyberGuardian** | Scanner de segurança | Python · dashboard · CI próprio | Em produção |
 
 ---
