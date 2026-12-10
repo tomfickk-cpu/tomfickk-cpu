@@ -34,6 +34,8 @@ Plataforma de orquestração neural multiagente em produção:
 
 📊 **Métricas de produção:** 157 runs no ledger · 90,4% de sucesso · roteamento < 1s · 70 releases versionadas
 
+🧠 **Por que é essencial:** cérebro agnóstico à interface que centraliza inteligência e controle da execução — transforma consumo bruto de tokens em operação cirúrgica, entrega ~90% de paridade com o estado da arte com custo previsível e soberania técnica. É a camada de otimização de custos para automação pesada.
+
 🌐 **Vitrine comercial:** [meupack.dev](https://meupack.dev) — o Orchestrator empacotado como produto
 
 ---
