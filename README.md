@@ -13,7 +13,7 @@ Trabalho diariamente com o que o mercado chama de *AI-native development*: **con
 
 ## 🧠 [ORCHESTRATOR](https://github.com/tomfickk-cpu/orchestrator)
 
-**966 agentes de IA · 1.367 testes · 90,6% de cobertura · v4.70.0**
+**966 agentes de IA · 1.367 testes · 90,5% de cobertura · v4.70.0**
 
 ![Orchestrator](projetos/orchestrator/assets/cover.png)
 
@@ -32,7 +32,7 @@ Plataforma de orquestração neural multiagente em produção:
 - **Observabilidade** — Prometheus + 21 dashboards Grafana
 - **Compliance nativa** — LGPD, eMAG e verticais brasileiras (Pix/BACEN, licitações)
 
-📊 **Métricas de produção:** 157 runs no ledger · 90,4% de sucesso · roteamento < 1s · 70 releases versionadas
+📊 **Métricas de produção:** 157 runs no ledger · 90,4% de sucesso (amostra 157, dez/2026) · roteamento < 1s · 70 releases versionadas
 
 🧠 **Por que é essencial:** cérebro agnóstico à interface que centraliza inteligência e controle da execução — transforma consumo bruto de tokens em operação cirúrgica, entrega ~90% de paridade com o estado da arte com custo previsível e soberania técnica. É a camada de otimização de custos para automação pesada.
 
